@@ -1,0 +1,57 @@
+{
+  "hero": {
+    "title": "Happy 8th Anniversary! ❤️",
+    "subtitle": "8 Years. 96 Months. 2,922 Days of Us."
+  },
+  "cards": [
+    { "img": "img/crml 2.jpg", "caption": "City walks with you 🏙️🚶‍♀️" },
+    { "img": "img/crml 3.jpg", "caption": "Our favorite escape 🌊⛵" },
+    { "img": "img/crml 4.jpg", "caption": "That infectious smile 😁❤️" },
+    { "img": "img/crml 5.jpg", "caption": "Pretty in pink 🌸✨" },
+    { "img": "img/crml.jpg", "caption": "To 8 years & forever! ♾️" }
+  ],
+  "wishes": [
+    "May our love be anchored in patience and kindness, enduring through all things without pride or envy.",
+    "May we walk in constant grace, choosing forgiveness daily and keeping no record of past wrongs.",
+    "May we protect our bond with unwavering trust, holding fast to hope and persevering together through every season.",
+    "May our words be a source of life and truth, always building each other up in humility and love.",
+    "May we serve one another with selfless hearts, honoring our commitment above our own individual desires.",
+    "May we remain steadfast and unified in purpose, knowing that a cord of three strands is not easily broken.",
+    "May the Lord bless us and make us fruitful, multiplying our joy, our strength, and our shared purpose as we walk in His favor according to Genesis 1:22.",
+    "Here's to a lifetime of walking faithfully together, deeply rooted in a covenant and a love that never fails!"
+  ],
+  "memories": [
+    {
+      "date": "August 22, 2018 - The First Date",
+      "text": "Remember when we went on our very first date? We were both a little bit awkward and so incredibly shy around each other, hahaha. I knew right then and there that we had something special."
+    },
+    {
+      "date": "Year 6 - Our Special Day",
+      "text": "This year was extra special because I finally started my job! It felt so good to finally be able to take you to those fancy places we talked about, and surprising you with the smartwatch was one of my favorite moments. Seeing you smile makes it all worth it. haha! ❤️"
+    },
+    {
+      "date": "Everyday - The Little Things",
+      "text": "It's the little things—like how we always support each other through thick and thin—that make my day better. Let's keep this energy going as we chase our next big goals: getting married, and one day building our dream life together as citizens in Malaysia or New Zealand! 💍✈️🇳🇿"
+    }
+  ],
+  "trivia": [
+    {
+      "question": "What date did our beautiful journey officially begin?",
+      "options": ["July 18, 2018", "August 18, 2018", "September 18, 2018"],
+      "correct": 0,
+      "fact": "We were both so incredibly shy and awkward, but it was perfect!"
+    },
+    {
+      "question": "What surprise gift did I give you during our 6th year milestone?",
+      "options": ["A custom necklace", "A smartphone", "A smartwatch"],
+      "correct": 2,
+      "fact": "Surprising you with it and seeing you smile was one of my absolute favorite moments!"
+    },
+    {
+      "question": "Where are our ultimate long-term citizenship dream destinations?",
+      "options": ["Malaysia or New Zealand", "Singapore or Australia", "Japan or Canada"],
+      "correct": 0,
+      "fact": "We will continue to support each other until we build our dream life together there!"
+    }
+  ]
+}

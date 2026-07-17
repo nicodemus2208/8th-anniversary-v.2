@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memory Stack | 8 Years ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1 id="hero-title">❤️</h1>
+        <p id="hero-subtitle" class="subtitle"></p>
+    </header>
+
+    <!-- Navigation Bar Control Panel Component -->
+    <nav class="nav-control-bar">
+        <button class="nav-btn active" onclick="switchView('gallery-view')">📸 Gallery</button>
+        <button class="nav-btn" onclick="switchView('wishes-view')">📜 8 Wishes</button>
+        <button class="nav-btn" onclick="switchView('timeline-view')">⏳ Timeline</button>
+        <button class="nav-btn" onclick="switchView('game-view')">🎮 Our Trivia</button>
+    </nav>
+
+    <main class="main-container">
+        
+        <!-- View 1: Draggable Stack Section -->
+        <div id="gallery-view" class="app-view active-view">
+            <div class="photo-stack-wrapper">
+                <h2>Our Journey Together</h2>
+                <p class="hint">👇 Toss or drag the top photo to see the next memory 👇</p>
+                <div id="stack-container" class="stack-container"></div>
+            </div>
+        </div>
+
+        <!-- View 2: 8 Wishes Container -->
+        <div id="wishes-view" class="app-view">
+            <section class="content-block">
+                <h2 class="section-title">8 Wishes for Our 8th Year and Beyond</h2>
+                <ul id="wishes-list" class="wishes-list"></ul>
+            </section>
+        </div>
+
+        <!-- View 3: Favorite Memories Timeline Container -->
+        <div id="timeline-view" class="app-view">
+            <section class="content-block">
+                <h2 class="section-title">Our Historic Timeline</h2>
+                <div id="memories-container"></div>
+            </section>
+        </div>
+
+        <!-- View 4: Mini-Quiz Interactive View -->
+        <div id="game-view" class="app-view">
+            <section class="content-block text-center">
+                <h2 class="section-title">How Well Do You Know Us?</h2>
+                <div id="trivia-box">
+                    <p id="trivia-question" class="trivia-q"></p>
+                    <div id="trivia-options" class="trivia-btn-container"></div>
+                    <p id="trivia-feedback" class="trivia-f hidden"></p>
+                    <button id="trivia-next-btn" class="action-btn hidden" onclick="nextQuestion()">Next Question ➡️</button>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
